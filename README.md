@@ -1,4 +1,4 @@
-# OEIS A059442: Fence conjecture counterexample (not yet submitted)
+# OEIS A059442: the fence conjecture for Ramsey numbers fails at m = n = 74
 
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 28 Nov 2026).
