@@ -37,6 +37,14 @@ essential (it passes in the referee's and the repository's programs). For large 
 log p(s) <= ts + pi^2/(6t) (Euler product, e^x - 1 >= x), so the fence bound is exp(O(sqrt k)), below Erdos's 2^(k/2).
 Verdict: correct.
 
+29 November 2026, before submission (the guide, a later thread, on the lab's server, Ubuntu 24.04, Python 3.12): the
+three programs rerun (`producer.py`, `check.py`, `independent_check.py`: PASS each); and a computation written anew from
+the statement (partitions into exactly k parts by the "parts of size at most k" recurrence, checked on row 7 of
+A008284; exact integers): T(216,74) = 18420969414, the fence bound B = 147 T + 75 = 2707882503933, and
+2 C(B,74) < 2^2701 with a ratio of about 1.93 (bit lengths 2701 and 2702). So by the first-moment count a 2-colouring
+of the complete graph on B vertices without a monochromatic K_74 exists, R(74,74) > B. Scanning k = 3..199 with the
+same test, 74 is the first diagonal index at which this argument beats the fence bound.
+
 ## Verdict
 
 complete — R(74,74) > 2,707,882,503,933 and the eventual failure of the fence bound are proved (read independently
