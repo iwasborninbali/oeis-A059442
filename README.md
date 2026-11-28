@@ -1,7 +1,7 @@
 # OEIS A059442: Fence conjecture counterexample (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 15 Nov 2026).
+**OEIS status: not submitted** (lab registry, 28 Nov 2026).
 
 - [A059442](https://oeis.org/A059442), Fence conjecture fails at m = n = 74 (Erdos 1947): **verified** (2026-11-15: certificate complete: guide's reading, independent referee and replay, prior art (15 Nov 2026)). Certificate: complete.
 
