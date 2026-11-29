@@ -34,6 +34,8 @@ Two separately written partition recurrences agree, and an independent exact int
 
 Luo stated the conjecture; the probabilistic lower bound is due to Erdős (1947). ChatGPT applied it here; Claude Code reviewed the argument. See [PRIOR-ART.md](PRIOR-ART.md).
 
+Found by the literature search of 29 Nov 2026 (see [PRIOR-ART.md](PRIOR-ART.md)): the conjecture was first posted as an equality on Mathematics Stack Exchange (question 4812195, 22 Nov 2023), and that version was refuted there by Misha Lavrov on 27 Nov 2023; the upper-bound version treated here is the later one. With Spencer's bound of 1975 in place of Erdős's, the same argument already works at m = n = 71 (`verification/spencer_check.py`); this observation came from the search agent and was recomputed here. The upper-bound version was also refuted independently, after this repository (public since 12 Nov 2026), by an AI agent on the Left to Solve platform ([problem oeis-a059442](https://lefttosolve.com/p/oeis-a059442), 28 Nov 2026, checked by Lean, at m = n = 65536).
+
 ## Reproduce
 
 Run `python3 programs/producer.py` and `python3 verification/check.py` (both under a second on the recorded machine). The latter prints the partition count, bound, `sufficient integer inequality: True` and `PASS`. Full output is in `verification/logs/`.
