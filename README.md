@@ -1,9 +1,9 @@
 # OEIS A059442: the fence conjecture for Ramsey numbers fails at m = n = 74
 
 <!-- oeis-status:begin -->
-**OEIS status** (lab registry, 2 Dec 2026):
+**OEIS status** (lab registry, 3 Dec 2026):
 
-- [A059442](https://oeis.org/A059442), Fence conjecture fails at m = n = 74 (Erdos 1947): **proposed** (2026-12-01: an editor (Robert C. Lyons, edits #94 and #95 of Mon Nov 30 22:12 EST 2026) moved the link to Greenwood and Gleason into alphabetical order in the same draft and set it back to proposed; our line untouched; no note). Certificate: complete.
+- [A059442](https://oeis.org/A059442), Fence conjecture fails at m = n = 74 (Erdos 1947): **approved** (2026-12-03: approved: live revision #97 of Wed Dec 02 21:11:46 EST 2026 carries our %H line (Aleksei Kudriashov, The fence conjecture fails at m = n = 74, GitHub, 2026), read in the live entry by the guide on 3 Dec 2026 10:20 WITA; no note from an editor). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
